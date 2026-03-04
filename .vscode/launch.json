@@ -1,0 +1,31 @@
+{
+    // 使用 IntelliSense 了解相关属性。 
+    // 悬停以查看现有属性的描述。
+    // 欲了解更多信息，请访问: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "hgap",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "src/main.py",     
+            "python": "/home/lwq/anaconda3/envs/hgap/bin/python",
+            "console": "integratedTerminal",
+            "justMyCode": false,
+            "env": {
+                "CUDA_VISIBLE_DEVICES": "0"
+            },                   
+            "args": [
+                "--config=hpn_qmix",        
+                "--env-config=sc2_v2_terran",
+                // "--env-config=sc2",                
+                // "with",
+                "--map_name=10gen_terran",
+                "--gpu_id=0",
+                "--agent=hpns_rnn",
+                "--checkpoint=", 
+            ],
+            "cwd": "/home/lwq/workspace2/hgap"
+        }
+    ]
+}

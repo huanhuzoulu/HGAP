@@ -1,0 +1,110 @@
+{
+  "artifacts": [],
+  "command": "my_main",
+  "experiment": {
+    "base_dir": "/home/lwq/workspace2/hgap/src",
+    "dependencies": [
+      "numpy==1.20.0",
+      "pynvml==11.0.0",
+      "PyYAML==3.13",
+      "sacred==0.8.7",
+      "torch==1.12.0+cu116"
+    ],
+    "mainfile": "main.py",
+    "name": "alpha",
+    "repositories": [
+      {
+        "commit": "3f77b55c4ad3b190a1f0c5371c47d299357658be",
+        "dirty": true,
+        "url": "git://home/lwq/workspace2"
+      },
+      {
+        "commit": "3f77b55c4ad3b190a1f0c5371c47d299357658be",
+        "dirty": true,
+        "url": "git://home/lwq/workspace2"
+      },
+      {
+        "commit": "3f77b55c4ad3b190a1f0c5371c47d299357658be",
+        "dirty": true,
+        "url": "git://home/lwq/workspace2"
+      }
+    ],
+    "sources": [
+      [
+        "main.py",
+        "_sources/main_e24afafca7cf5a1cc86ba1d013e869c7.py"
+      ],
+      [
+        "run.py",
+        "_sources/run_352fccf8f02d99c756ee4d7ca41f5525.py"
+      ],
+      [
+        "utils/logging.py",
+        "_sources/logging_fbd4cca7eb8226e125dec53d1b03d8be.py"
+      ]
+    ]
+  },
+  "fail_trace": [
+    "Traceback (most recent call last):\n",
+    "  File \"/home/lwq/anaconda3/envs/hgap/lib/python3.8/site-packages/sacred/config/captured_function.py\", line 42, in captured_function\n    result = wrapped(*args, **kwargs)\n",
+    "  File \"src/main.py\", line 36, in my_main\n    run(_run, config, _log)\n",
+    "  File \"/home/lwq/workspace2/hgap/src/run.py\", line 51, in run\n    run_sequential(args=args, logger=logger)\n",
+    "  File \"/home/lwq/workspace2/hgap/src/run.py\", line 134, in run_sequential\n    mac = mac_REGISTRY[args.mac](buffer.scheme, groups, args)\n",
+    "  File \"/home/lwq/workspace2/hgap/src/controllers/hpn_controller.py\", line 18, in __init__\n    super(HPNMAC, self).__init__(scheme, groups, args)\n",
+    "  File \"/home/lwq/workspace2/hgap/src/controllers/basic_controller.py\", line 12, in __init__\n    self._build_agents(input_shape)\n",
+    "  File \"/home/lwq/workspace2/hgap/src/controllers/basic_controller.py\", line 162, in _build_agents\n    self.agent = agent_REGISTRY[self.args.agent](input_shape, self.args)\n",
+    "KeyError: None\n"
+  ],
+  "heartbeat": "2026-03-02T08:33:09.012213",
+  "host": {
+    "ENV": {},
+    "cpu": "13th Gen Intel(R) Core(TM) i9-13900HX",
+    "gpus": {
+      "driver_version": "580.126.09",
+      "gpus": [
+        {
+          "model": "NVIDIA GeForce RTX 4090 Laptop GPU",
+          "persistence_mode": false,
+          "total_memory": 16376
+        }
+      ]
+    },
+    "hostname": "lwq-Legion-Y9000P-IRX8H",
+    "os": [
+      "Linux",
+      "Linux-6.8.0-101-generic-x86_64-with-glibc2.17"
+    ],
+    "python_version": "3.8.20"
+  },
+  "meta": {
+    "command": "my_main",
+    "named_configs": [],
+    "options": {
+      "--beat-interval": null,
+      "--capture": null,
+      "--comment": null,
+      "--debug": false,
+      "--enforce_clean": false,
+      "--file_storage": null,
+      "--force": false,
+      "--help": false,
+      "--id": null,
+      "--loglevel": null,
+      "--mongo_db": null,
+      "--name": null,
+      "--pdb": false,
+      "--print-config": false,
+      "--priority": null,
+      "--queue": false,
+      "--s3": null,
+      "--sql": null,
+      "--tiny_db": null,
+      "--unobserved": false
+    }
+  },
+  "resources": [],
+  "result": null,
+  "start_time": "2026-03-02T08:33:08.906140",
+  "status": "FAILED",
+  "stop_time": "2026-03-02T08:33:09.013020"
+}

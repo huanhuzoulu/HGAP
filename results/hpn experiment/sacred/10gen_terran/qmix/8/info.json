@@ -1,0 +1,2298 @@
+{
+  "battle_won_mean": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.018518518518518517,
+    0.04032258064516129,
+    0.04032258064516129,
+    0.05803571428571429,
+    0.11637931034482758,
+    0.12980769230769232,
+    0.17708333333333334,
+    0.18303571428571427,
+    0.28125,
+    0.23275862068965517,
+    0.23275862068965517,
+    0.33035714285714285,
+    0.2413793103448276,
+    0.3101851851851852,
+    0.3080357142857143,
+    0.2932692307692308,
+    0.3
+  ],
+  "battle_won_mean_T": [
+    320,
+    10537,
+    20893,
+    31303,
+    41359,
+    51441,
+    61723,
+    72098,
+    82364,
+    92600,
+    102958,
+    113135,
+    123264,
+    133523,
+    143805,
+    153805,
+    163916,
+    174413,
+    184579,
+    194699,
+    204997,
+    215073
+  ],
+  "dead_allies_mean": [
+    4.625,
+    4.629166666666666,
+    4.65625,
+    4.695,
+    4.697115384615385,
+    4.652777777777778,
+    4.584677419354839,
+    4.584677419354839,
+    4.473214285714286,
+    4.327586206896552,
+    4.274038461538462,
+    4.052083333333333,
+    4.232142857142857,
+    3.919642857142857,
+    4.008620689655173,
+    4.137931034482759,
+    3.8125,
+    3.939655172413793,
+    3.925925925925926,
+    3.825892857142857,
+    3.9663461538461537,
+    3.92
+  ],
+  "dead_allies_mean_T": [
+    320,
+    10537,
+    20893,
+    31303,
+    41359,
+    51441,
+    61723,
+    72098,
+    82364,
+    92600,
+    102958,
+    113135,
+    123264,
+    133523,
+    143805,
+    153805,
+    163916,
+    174413,
+    184579,
+    194699,
+    204997,
+    215073
+  ],
+  "dead_enemies_mean": [
+    0.0,
+    0.2375,
+    0.28125,
+    0.365,
+    0.5432692307692307,
+    0.6203703703703703,
+    0.5725806451612904,
+    0.6895161290322581,
+    1.1160714285714286,
+    1.3663793103448276,
+    1.6682692307692308,
+    1.890625,
+    2.2232142857142856,
+    2.5267857142857144,
+    2.5086206896551726,
+    2.375,
+    2.7723214285714284,
+    2.4310344827586206,
+    2.7824074074074074,
+    2.6875,
+    2.730769230769231,
+    2.72
+  ],
+  "dead_enemies_mean_T": [
+    320,
+    10537,
+    20893,
+    31303,
+    41359,
+    51441,
+    61723,
+    72098,
+    82364,
+    92600,
+    102958,
+    113135,
+    123264,
+    133523,
+    143805,
+    153805,
+    163916,
+    174413,
+    184579,
+    194699,
+    204997,
+    215073
+  ],
+  "ep_length_mean": [
+    40.0,
+    42.57083333333333,
+    46.232142857142854,
+    52.05,
+    48.34615384615385,
+    46.675925925925924,
+    41.45967741935484,
+    41.83467741935484,
+    45.830357142857146,
+    44.12068965517241,
+    49.79807692307692,
+    53.005208333333336,
+    45.21875,
+    45.799107142857146,
+    44.31896551724138,
+    43.10344827586207,
+    45.138392857142854,
+    45.24568965517241,
+    47.06481481481482,
+    45.17857142857143,
+    49.50961538461539,
+    50.38
+  ],
+  "ep_length_mean_T": [
+    320,
+    10537,
+    20893,
+    31303,
+    41359,
+    51441,
+    61723,
+    72098,
+    82364,
+    92600,
+    102958,
+    113135,
+    123264,
+    133523,
+    143805,
+    153805,
+    163916,
+    174413,
+    184579,
+    194699,
+    204997,
+    215073
+  ],
+  "episode": [
+    240,
+    464,
+    664,
+    864,
+    1088,
+    1328,
+    1576,
+    1800,
+    2024,
+    2240,
+    2440,
+    2656,
+    2872,
+    3112,
+    3344,
+    3568,
+    3800,
+    4008,
+    4232,
+    4440,
+    4648
+  ],
+  "episode_T": [
+    10214,
+    20521,
+    30587,
+    40663,
+    50985,
+    61029,
+    71369,
+    81666,
+    91692,
+    102190,
+    112517,
+    122541,
+    132548,
+    142768,
+    152878,
+    163255,
+    173285,
+    183490,
+    193642,
+    203963,
+    214410
+  ],
+  "epsilon": [
+    1.0,
+    0.902967,
+    0.8050505,
+    0.7094235,
+    0.6108040000000001,
+    0.5156425,
+    0.4168425000000001,
+    0.31894500000000003,
+    0.2207150000000001,
+    0.12330200000000013,
+    0.05,
+    0.05,
+    0.05,
+    0.05,
+    0.05,
+    0.05,
+    0.05,
+    0.05,
+    0.05,
+    0.05,
+    0.05,
+    0.05
+  ],
+  "epsilon_T": [
+    320,
+    10537,
+    20893,
+    31303,
+    41359,
+    51441,
+    61723,
+    72098,
+    82364,
+    92600,
+    102958,
+    113135,
+    123264,
+    133523,
+    143805,
+    153805,
+    163916,
+    174413,
+    184579,
+    194699,
+    204997,
+    215073
+  ],
+  "grad_norm": [
+    {
+      "py/reduce": [
+        {
+          "py/function": "torch._utils._rebuild_tensor_v2"
+        },
+        {
+          "py/tuple": [
+            {
+              "py/reduce": [
+                {
+                  "py/function": "torch.storage._load_from_bytes"
+                },
+                {
+                  "py/tuple": [
+                    {
+                      "py/b64": "gAKKCmz8nEb5IGqoUBkugAJN6QMugAJ9cQAoWBAAAABwcm90b2NvbF92ZXJzaW9ucQFN6QNYDQAAAGxpdHRsZV9lbmRpYW5xAohYCgAAAHR5cGVfc2l6ZXNxA31xBChYBQAAAHNob3J0cQVLAlgDAAAAaW50cQZLBFgEAAAAbG9uZ3EHSwR1dS6AAihYBwAAAHN0b3JhZ2VxAGN0b3JjaApGbG9hdFN0b3JhZ2UKcQFYCgAAADM1MTkzMTkxMDRxAlgGAAAAY3VkYTowcQNLAU50cQRRLoACXXEAWAoAAAAzNTE5MzE5MTA0cQFhLgEAAAAAAAAAjuIFQA=="
+                    }
+                  ]
+                }
+              ]
+            },
+            0,
+            {
+              "py/tuple": []
+            },
+            {
+              "py/tuple": []
+            },
+            false,
+            {
+              "py/reduce": [
+                {
+                  "py/type": "collections.OrderedDict"
+                },
+                {
+                  "py/tuple": []
+                },
+                null,
+                null,
+                {
+                  "py/tuple": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "py/reduce": [
+        {
+          "py/function": "torch._utils._rebuild_tensor_v2"
+        },
+        {
+          "py/tuple": [
+            {
+              "py/reduce": [
+                {
+                  "py/function": "torch.storage._load_from_bytes"
+                },
+                {
+                  "py/tuple": [
+                    {
+                      "py/b64": "gAKKCmz8nEb5IGqoUBkugAJN6QMugAJ9cQAoWBAAAABwcm90b2NvbF92ZXJzaW9ucQFN6QNYDQAAAGxpdHRsZV9lbmRpYW5xAohYCgAAAHR5cGVfc2l6ZXNxA31xBChYBQAAAHNob3J0cQVLAlgDAAAAaW50cQZLBFgEAAAAbG9uZ3EHSwR1dS6AAihYBwAAAHN0b3JhZ2VxAGN0b3JjaApGbG9hdFN0b3JhZ2UKcQFYCgAAADM1MTYzMzY0MTZxAlgGAAAAY3VkYTowcQNLAU50cQRRLoACXXEAWAoAAAAzNTE2MzM2NDE2cQFhLgEAAAAAAAAArBHgPg=="
+                    }
+                  ]
+                }
+              ]
+            },
+            0,
+            {
+              "py/tuple": []
+            },
+            {
+              "py/tuple": []
+            },
+            false,
+            {
+              "py/reduce": [
+                {
+                  "py/type": "collections.OrderedDict"
+                },
+                {
+                  "py/tuple": []
+                },
+                null,
+                null,
+                {
+                  "py/tuple": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "py/reduce": [
+        {
+          "py/function": "torch._utils._rebuild_tensor_v2"
+        },
+        {
+          "py/tuple": [
+            {
+              "py/reduce": [
+                {
+                  "py/function": "torch.storage._load_from_bytes"
+                },
+                {
+                  "py/tuple": [
+                    {
+                      "py/b64": "gAKKCmz8nEb5IGqoUBkugAJN6QMugAJ9cQAoWBAAAABwcm90b2NvbF92ZXJzaW9ucQFN6QNYDQAAAGxpdHRsZV9lbmRpYW5xAohYCgAAAHR5cGVfc2l6ZXNxA31xBChYBQAAAHNob3J0cQVLAlgDAAAAaW50cQZLBFgEAAAAbG9uZ3EHSwR1dS6AAihYBwAAAHN0b3JhZ2VxAGN0b3JjaApGbG9hdFN0b3JhZ2UKcQFYCgAAADM1Mjc0ODk4NzJxAlgGAAAAY3VkYTowcQNLAU50cQRRLoACXXEAWAoAAAAzNTI3NDg5ODcycQFhLgEAAAAAAAAAAdUbPg=="
+                    }
+                  ]
+                }
+              ]
+            },
+            0,
+            {
+              "py/tuple": []
+            },
+            {
+              "py/tuple": []
+            },
+            false,
+            {
+              "py/reduce": [
+                {
+                  "py/type": "collections.OrderedDict"
+                },
+                {
+                  "py/tuple": []
+                },
+                null,
+                null,
+                {
+                  "py/tuple": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "py/reduce": [
+        {
+          "py/function": "torch._utils._rebuild_tensor_v2"
+        },
+        {
+          "py/tuple": [
+            {
+              "py/reduce": [
+                {
+                  "py/function": "torch.storage._load_from_bytes"
+                },
+                {
+                  "py/tuple": [
+                    {
+                      "py/b64": "gAKKCmz8nEb5IGqoUBkugAJN6QMugAJ9cQAoWBAAAABwcm90b2NvbF92ZXJzaW9ucQFN6QNYDQAAAGxpdHRsZV9lbmRpYW5xAohYCgAAAHR5cGVfc2l6ZXNxA31xBChYBQAAAHNob3J0cQVLAlgDAAAAaW50cQZLBFgEAAAAbG9uZ3EHSwR1dS6AAihYBwAAAHN0b3JhZ2VxAGN0b3JjaApGbG9hdFN0b3JhZ2UKcQFYCgAAADM1MTc4MDEzOTJxAlgGAAAAY3VkYTowcQNLAU50cQRRLoACXXEAWAoAAAAzNTE3ODAxMzkycQFhLgEAAAAAAAAAAGAxPw=="
+                    }
+                  ]
+                }
+              ]
+            },
+            0,
+            {
+              "py/tuple": []
+            },
+            {
+              "py/tuple": []
+            },
+            false,
+            {
+              "py/reduce": [
+                {
+                  "py/type": "collections.OrderedDict"
+                },
+                {
+                  "py/tuple": []
+                },
+                null,
+                null,
+                {
+                  "py/tuple": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "py/reduce": [
+        {
+          "py/function": "torch._utils._rebuild_tensor_v2"
+        },
+        {
+          "py/tuple": [
+            {
+              "py/reduce": [
+                {
+                  "py/function": "torch.storage._load_from_bytes"
+                },
+                {
+                  "py/tuple": [
+                    {
+                      "py/b64": "gAKKCmz8nEb5IGqoUBkugAJN6QMugAJ9cQAoWBAAAABwcm90b2NvbF92ZXJzaW9ucQFN6QNYDQAAAGxpdHRsZV9lbmRpYW5xAohYCgAAAHR5cGVfc2l6ZXNxA31xBChYBQAAAHNob3J0cQVLAlgDAAAAaW50cQZLBFgEAAAAbG9uZ3EHSwR1dS6AAihYBwAAAHN0b3JhZ2VxAGN0b3JjaApGbG9hdFN0b3JhZ2UKcQFYCgAAADM1MjEzNzUzNzZxAlgGAAAAY3VkYTowcQNLAU50cQRRLoACXXEAWAoAAAAzNTIxMzc1Mzc2cQFhLgEAAAAAAAAAtSkGPw=="
+                    }
+                  ]
+                }
+              ]
+            },
+            0,
+            {
+              "py/tuple": []
+            },
+            {
+              "py/tuple": []
+            },
+            false,
+            {
+              "py/reduce": [
+                {
+                  "py/type": "collections.OrderedDict"
+                },
+                {
+                  "py/tuple": []
+                },
+                null,
+                null,
+                {
+                  "py/tuple": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "py/reduce": [
+        {
+          "py/function": "torch._utils._rebuild_tensor_v2"
+        },
+        {
+          "py/tuple": [
+            {
+              "py/reduce": [
+                {
+                  "py/function": "torch.storage._load_from_bytes"
+                },
+                {
+                  "py/tuple": [
+                    {
+                      "py/b64": "gAKKCmz8nEb5IGqoUBkugAJN6QMugAJ9cQAoWBAAAABwcm90b2NvbF92ZXJzaW9ucQFN6QNYDQAAAGxpdHRsZV9lbmRpYW5xAohYCgAAAHR5cGVfc2l6ZXNxA31xBChYBQAAAHNob3J0cQVLAlgDAAAAaW50cQZLBFgEAAAAbG9uZ3EHSwR1dS6AAihYBwAAAHN0b3JhZ2VxAGN0b3JjaApGbG9hdFN0b3JhZ2UKcQFYCgAAADM1MTc4OTU5MzZxAlgGAAAAY3VkYTowcQNLAU50cQRRLoACXXEAWAoAAAAzNTE3ODk1OTM2cQFhLgEAAAAAAAAAX73YPg=="
+                    }
+                  ]
+                }
+              ]
+            },
+            0,
+            {
+              "py/tuple": []
+            },
+            {
+              "py/tuple": []
+            },
+            false,
+            {
+              "py/reduce": [
+                {
+                  "py/type": "collections.OrderedDict"
+                },
+                {
+                  "py/tuple": []
+                },
+                null,
+                null,
+                {
+                  "py/tuple": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "py/reduce": [
+        {
+          "py/function": "torch._utils._rebuild_tensor_v2"
+        },
+        {
+          "py/tuple": [
+            {
+              "py/reduce": [
+                {
+                  "py/function": "torch.storage._load_from_bytes"
+                },
+                {
+                  "py/tuple": [
+                    {
+                      "py/b64": "gAKKCmz8nEb5IGqoUBkugAJN6QMugAJ9cQAoWBAAAABwcm90b2NvbF92ZXJzaW9ucQFN6QNYDQAAAGxpdHRsZV9lbmRpYW5xAohYCgAAAHR5cGVfc2l6ZXNxA31xBChYBQAAAHNob3J0cQVLAlgDAAAAaW50cQZLBFgEAAAAbG9uZ3EHSwR1dS6AAihYBwAAAHN0b3JhZ2VxAGN0b3JjaApGbG9hdFN0b3JhZ2UKcQFYCgAAADM1MTQ3NjEzOTJxAlgGAAAAY3VkYTowcQNLAU50cQRRLoACXXEAWAoAAAAzNTE0NzYxMzkycQFhLgEAAAAAAAAA9I/uPg=="
+                    }
+                  ]
+                }
+              ]
+            },
+            0,
+            {
+              "py/tuple": []
+            },
+            {
+              "py/tuple": []
+            },
+            false,
+            {
+              "py/reduce": [
+                {
+                  "py/type": "collections.OrderedDict"
+                },
+                {
+                  "py/tuple": []
+                },
+                null,
+                null,
+                {
+                  "py/tuple": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "py/reduce": [
+        {
+          "py/function": "torch._utils._rebuild_tensor_v2"
+        },
+        {
+          "py/tuple": [
+            {
+              "py/reduce": [
+                {
+                  "py/function": "torch.storage._load_from_bytes"
+                },
+                {
+                  "py/tuple": [
+                    {
+                      "py/b64": "gAKKCmz8nEb5IGqoUBkugAJN6QMugAJ9cQAoWBAAAABwcm90b2NvbF92ZXJzaW9ucQFN6QNYDQAAAGxpdHRsZV9lbmRpYW5xAohYCgAAAHR5cGVfc2l6ZXNxA31xBChYBQAAAHNob3J0cQVLAlgDAAAAaW50cQZLBFgEAAAAbG9uZ3EHSwR1dS6AAihYBwAAAHN0b3JhZ2VxAGN0b3JjaApGbG9hdFN0b3JhZ2UKcQFYCgAAADM1NjU0MTkzOTJxAlgGAAAAY3VkYTowcQNLAU50cQRRLoACXXEAWAoAAAAzNTY1NDE5MzkycQFhLgEAAAAAAAAAWh3hPw=="
+                    }
+                  ]
+                }
+              ]
+            },
+            0,
+            {
+              "py/tuple": []
+            },
+            {
+              "py/tuple": []
+            },
+            false,
+            {
+              "py/reduce": [
+                {
+                  "py/type": "collections.OrderedDict"
+                },
+                {
+                  "py/tuple": []
+                },
+                null,
+                null,
+                {
+                  "py/tuple": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "py/reduce": [
+        {
+          "py/function": "torch._utils._rebuild_tensor_v2"
+        },
+        {
+          "py/tuple": [
+            {
+              "py/reduce": [
+                {
+                  "py/function": "torch.storage._load_from_bytes"
+                },
+                {
+                  "py/tuple": [
+                    {
+                      "py/b64": "gAKKCmz8nEb5IGqoUBkugAJN6QMugAJ9cQAoWBAAAABwcm90b2NvbF92ZXJzaW9ucQFN6QNYDQAAAGxpdHRsZV9lbmRpYW5xAohYCgAAAHR5cGVfc2l6ZXNxA31xBChYBQAAAHNob3J0cQVLAlgDAAAAaW50cQZLBFgEAAAAbG9uZ3EHSwR1dS6AAihYBwAAAHN0b3JhZ2VxAGN0b3JjaApGbG9hdFN0b3JhZ2UKcQFYCgAAADM1MTkyMzcyNjRxAlgGAAAAY3VkYTowcQNLAU50cQRRLoACXXEAWAoAAAAzNTE5MjM3MjY0cQFhLgEAAAAAAAAAAJVLPw=="
+                    }
+                  ]
+                }
+              ]
+            },
+            0,
+            {
+              "py/tuple": []
+            },
+            {
+              "py/tuple": []
+            },
+            false,
+            {
+              "py/reduce": [
+                {
+                  "py/type": "collections.OrderedDict"
+                },
+                {
+                  "py/tuple": []
+                },
+                null,
+                null,
+                {
+                  "py/tuple": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "py/reduce": [
+        {
+          "py/function": "torch._utils._rebuild_tensor_v2"
+        },
+        {
+          "py/tuple": [
+            {
+              "py/reduce": [
+                {
+                  "py/function": "torch.storage._load_from_bytes"
+                },
+                {
+                  "py/tuple": [
+                    {
+                      "py/b64": "gAKKCmz8nEb5IGqoUBkugAJN6QMugAJ9cQAoWBAAAABwcm90b2NvbF92ZXJzaW9ucQFN6QNYDQAAAGxpdHRsZV9lbmRpYW5xAohYCgAAAHR5cGVfc2l6ZXNxA31xBChYBQAAAHNob3J0cQVLAlgDAAAAaW50cQZLBFgEAAAAbG9uZ3EHSwR1dS6AAihYBwAAAHN0b3JhZ2VxAGN0b3JjaApGbG9hdFN0b3JhZ2UKcQFYCgAAADM1NjMyOTY3MjBxAlgGAAAAY3VkYTowcQNLAU50cQRRLoACXXEAWAoAAAAzNTYzMjk2NzIwcQFhLgEAAAAAAAAA8NmkPg=="
+                    }
+                  ]
+                }
+              ]
+            },
+            0,
+            {
+              "py/tuple": []
+            },
+            {
+              "py/tuple": []
+            },
+            false,
+            {
+              "py/reduce": [
+                {
+                  "py/type": "collections.OrderedDict"
+                },
+                {
+                  "py/tuple": []
+                },
+                null,
+                null,
+                {
+                  "py/tuple": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "py/reduce": [
+        {
+          "py/function": "torch._utils._rebuild_tensor_v2"
+        },
+        {
+          "py/tuple": [
+            {
+              "py/reduce": [
+                {
+                  "py/function": "torch.storage._load_from_bytes"
+                },
+                {
+                  "py/tuple": [
+                    {
+                      "py/b64": "gAKKCmz8nEb5IGqoUBkugAJN6QMugAJ9cQAoWBAAAABwcm90b2NvbF92ZXJzaW9ucQFN6QNYDQAAAGxpdHRsZV9lbmRpYW5xAohYCgAAAHR5cGVfc2l6ZXNxA31xBChYBQAAAHNob3J0cQVLAlgDAAAAaW50cQZLBFgEAAAAbG9uZ3EHSwR1dS6AAihYBwAAAHN0b3JhZ2VxAGN0b3JjaApGbG9hdFN0b3JhZ2UKcQFYCgAAADM1MTc1MjExMzZxAlgGAAAAY3VkYTowcQNLAU50cQRRLoACXXEAWAoAAAAzNTE3NTIxMTM2cQFhLgEAAAAAAAAAcp6pPg=="
+                    }
+                  ]
+                }
+              ]
+            },
+            0,
+            {
+              "py/tuple": []
+            },
+            {
+              "py/tuple": []
+            },
+            false,
+            {
+              "py/reduce": [
+                {
+                  "py/type": "collections.OrderedDict"
+                },
+                {
+                  "py/tuple": []
+                },
+                null,
+                null,
+                {
+                  "py/tuple": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "py/reduce": [
+        {
+          "py/function": "torch._utils._rebuild_tensor_v2"
+        },
+        {
+          "py/tuple": [
+            {
+              "py/reduce": [
+                {
+                  "py/function": "torch.storage._load_from_bytes"
+                },
+                {
+                  "py/tuple": [
+                    {
+                      "py/b64": "gAKKCmz8nEb5IGqoUBkugAJN6QMugAJ9cQAoWBAAAABwcm90b2NvbF92ZXJzaW9ucQFN6QNYDQAAAGxpdHRsZV9lbmRpYW5xAohYCgAAAHR5cGVfc2l6ZXNxA31xBChYBQAAAHNob3J0cQVLAlgDAAAAaW50cQZLBFgEAAAAbG9uZ3EHSwR1dS6AAihYBwAAAHN0b3JhZ2VxAGN0b3JjaApGbG9hdFN0b3JhZ2UKcQFYCgAAADM1MTU2Nzg4OTZxAlgGAAAAY3VkYTowcQNLAU50cQRRLoACXXEAWAoAAAAzNTE1Njc4ODk2cQFhLgEAAAAAAAAADtXUPw=="
+                    }
+                  ]
+                }
+              ]
+            },
+            0,
+            {
+              "py/tuple": []
+            },
+            {
+              "py/tuple": []
+            },
+            false,
+            {
+              "py/reduce": [
+                {
+                  "py/type": "collections.OrderedDict"
+                },
+                {
+                  "py/tuple": []
+                },
+                null,
+                null,
+                {
+                  "py/tuple": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "py/reduce": [
+        {
+          "py/function": "torch._utils._rebuild_tensor_v2"
+        },
+        {
+          "py/tuple": [
+            {
+              "py/reduce": [
+                {
+                  "py/function": "torch.storage._load_from_bytes"
+                },
+                {
+                  "py/tuple": [
+                    {
+                      "py/b64": "gAKKCmz8nEb5IGqoUBkugAJN6QMugAJ9cQAoWBAAAABwcm90b2NvbF92ZXJzaW9ucQFN6QNYDQAAAGxpdHRsZV9lbmRpYW5xAohYCgAAAHR5cGVfc2l6ZXNxA31xBChYBQAAAHNob3J0cQVLAlgDAAAAaW50cQZLBFgEAAAAbG9uZ3EHSwR1dS6AAihYBwAAAHN0b3JhZ2VxAGN0b3JjaApGbG9hdFN0b3JhZ2UKcQFYCgAAADM1MjA0MzA0OTZxAlgGAAAAY3VkYTowcQNLAU50cQRRLoACXXEAWAoAAAAzNTIwNDMwNDk2cQFhLgEAAAAAAAAAToErPw=="
+                    }
+                  ]
+                }
+              ]
+            },
+            0,
+            {
+              "py/tuple": []
+            },
+            {
+              "py/tuple": []
+            },
+            false,
+            {
+              "py/reduce": [
+                {
+                  "py/type": "collections.OrderedDict"
+                },
+                {
+                  "py/tuple": []
+                },
+                null,
+                null,
+                {
+                  "py/tuple": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "py/reduce": [
+        {
+          "py/function": "torch._utils._rebuild_tensor_v2"
+        },
+        {
+          "py/tuple": [
+            {
+              "py/reduce": [
+                {
+                  "py/function": "torch.storage._load_from_bytes"
+                },
+                {
+                  "py/tuple": [
+                    {
+                      "py/b64": "gAKKCmz8nEb5IGqoUBkugAJN6QMugAJ9cQAoWBAAAABwcm90b2NvbF92ZXJzaW9ucQFN6QNYDQAAAGxpdHRsZV9lbmRpYW5xAohYCgAAAHR5cGVfc2l6ZXNxA31xBChYBQAAAHNob3J0cQVLAlgDAAAAaW50cQZLBFgEAAAAbG9uZ3EHSwR1dS6AAihYBwAAAHN0b3JhZ2VxAGN0b3JjaApGbG9hdFN0b3JhZ2UKcQFYCgAAADM1NTA5Njc4NTZxAlgGAAAAY3VkYTowcQNLAU50cQRRLoACXXEAWAoAAAAzNTUwOTY3ODU2cQFhLgEAAAAAAAAAs4ffPw=="
+                    }
+                  ]
+                }
+              ]
+            },
+            0,
+            {
+              "py/tuple": []
+            },
+            {
+              "py/tuple": []
+            },
+            false,
+            {
+              "py/reduce": [
+                {
+                  "py/type": "collections.OrderedDict"
+                },
+                {
+                  "py/tuple": []
+                },
+                null,
+                null,
+                {
+                  "py/tuple": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "py/reduce": [
+        {
+          "py/function": "torch._utils._rebuild_tensor_v2"
+        },
+        {
+          "py/tuple": [
+            {
+              "py/reduce": [
+                {
+                  "py/function": "torch.storage._load_from_bytes"
+                },
+                {
+                  "py/tuple": [
+                    {
+                      "py/b64": "gAKKCmz8nEb5IGqoUBkugAJN6QMugAJ9cQAoWBAAAABwcm90b2NvbF92ZXJzaW9ucQFN6QNYDQAAAGxpdHRsZV9lbmRpYW5xAohYCgAAAHR5cGVfc2l6ZXNxA31xBChYBQAAAHNob3J0cQVLAlgDAAAAaW50cQZLBFgEAAAAbG9uZ3EHSwR1dS6AAihYBwAAAHN0b3JhZ2VxAGN0b3JjaApGbG9hdFN0b3JhZ2UKcQFYCgAAADM1MjE2NjMwNTZxAlgGAAAAY3VkYTowcQNLAU50cQRRLoACXXEAWAoAAAAzNTIxNjYzMDU2cQFhLgEAAAAAAAAAixqDPw=="
+                    }
+                  ]
+                }
+              ]
+            },
+            0,
+            {
+              "py/tuple": []
+            },
+            {
+              "py/tuple": []
+            },
+            false,
+            {
+              "py/reduce": [
+                {
+                  "py/type": "collections.OrderedDict"
+                },
+                {
+                  "py/tuple": []
+                },
+                null,
+                null,
+                {
+                  "py/tuple": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "py/reduce": [
+        {
+          "py/function": "torch._utils._rebuild_tensor_v2"
+        },
+        {
+          "py/tuple": [
+            {
+              "py/reduce": [
+                {
+                  "py/function": "torch.storage._load_from_bytes"
+                },
+                {
+                  "py/tuple": [
+                    {
+                      "py/b64": "gAKKCmz8nEb5IGqoUBkugAJN6QMugAJ9cQAoWBAAAABwcm90b2NvbF92ZXJzaW9ucQFN6QNYDQAAAGxpdHRsZV9lbmRpYW5xAohYCgAAAHR5cGVfc2l6ZXNxA31xBChYBQAAAHNob3J0cQVLAlgDAAAAaW50cQZLBFgEAAAAbG9uZ3EHSwR1dS6AAihYBwAAAHN0b3JhZ2VxAGN0b3JjaApGbG9hdFN0b3JhZ2UKcQFYCgAAADM1MjE0MTAzMDRxAlgGAAAAY3VkYTowcQNLAU50cQRRLoACXXEAWAoAAAAzNTIxNDEwMzA0cQFhLgEAAAAAAAAAUA8bQA=="
+                    }
+                  ]
+                }
+              ]
+            },
+            0,
+            {
+              "py/tuple": []
+            },
+            {
+              "py/tuple": []
+            },
+            false,
+            {
+              "py/reduce": [
+                {
+                  "py/type": "collections.OrderedDict"
+                },
+                {
+                  "py/tuple": []
+                },
+                null,
+                null,
+                {
+                  "py/tuple": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "py/reduce": [
+        {
+          "py/function": "torch._utils._rebuild_tensor_v2"
+        },
+        {
+          "py/tuple": [
+            {
+              "py/reduce": [
+                {
+                  "py/function": "torch.storage._load_from_bytes"
+                },
+                {
+                  "py/tuple": [
+                    {
+                      "py/b64": "gAKKCmz8nEb5IGqoUBkugAJN6QMugAJ9cQAoWBAAAABwcm90b2NvbF92ZXJzaW9ucQFN6QNYDQAAAGxpdHRsZV9lbmRpYW5xAohYCgAAAHR5cGVfc2l6ZXNxA31xBChYBQAAAHNob3J0cQVLAlgDAAAAaW50cQZLBFgEAAAAbG9uZ3EHSwR1dS6AAihYBwAAAHN0b3JhZ2VxAGN0b3JjaApGbG9hdFN0b3JhZ2UKcQFYCgAAADM1MjA0OTIyNzJxAlgGAAAAY3VkYTowcQNLAU50cQRRLoACXXEAWAoAAAAzNTIwNDkyMjcycQFhLgEAAAAAAAAA2J1jPw=="
+                    }
+                  ]
+                }
+              ]
+            },
+            0,
+            {
+              "py/tuple": []
+            },
+            {
+              "py/tuple": []
+            },
+            false,
+            {
+              "py/reduce": [
+                {
+                  "py/type": "collections.OrderedDict"
+                },
+                {
+                  "py/tuple": []
+                },
+                null,
+                null,
+                {
+                  "py/tuple": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "py/reduce": [
+        {
+          "py/function": "torch._utils._rebuild_tensor_v2"
+        },
+        {
+          "py/tuple": [
+            {
+              "py/reduce": [
+                {
+                  "py/function": "torch.storage._load_from_bytes"
+                },
+                {
+                  "py/tuple": [
+                    {
+                      "py/b64": "gAKKCmz8nEb5IGqoUBkugAJN6QMugAJ9cQAoWBAAAABwcm90b2NvbF92ZXJzaW9ucQFN6QNYDQAAAGxpdHRsZV9lbmRpYW5xAohYCgAAAHR5cGVfc2l6ZXNxA31xBChYBQAAAHNob3J0cQVLAlgDAAAAaW50cQZLBFgEAAAAbG9uZ3EHSwR1dS6AAihYBwAAAHN0b3JhZ2VxAGN0b3JjaApGbG9hdFN0b3JhZ2UKcQFYCgAAADM1MjAwODMzMjhxAlgGAAAAY3VkYTowcQNLAU50cQRRLoACXXEAWAoAAAAzNTIwMDgzMzI4cQFhLgEAAAAAAAAArLMYQA=="
+                    }
+                  ]
+                }
+              ]
+            },
+            0,
+            {
+              "py/tuple": []
+            },
+            {
+              "py/tuple": []
+            },
+            false,
+            {
+              "py/reduce": [
+                {
+                  "py/type": "collections.OrderedDict"
+                },
+                {
+                  "py/tuple": []
+                },
+                null,
+                null,
+                {
+                  "py/tuple": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "py/reduce": [
+        {
+          "py/function": "torch._utils._rebuild_tensor_v2"
+        },
+        {
+          "py/tuple": [
+            {
+              "py/reduce": [
+                {
+                  "py/function": "torch.storage._load_from_bytes"
+                },
+                {
+                  "py/tuple": [
+                    {
+                      "py/b64": "gAKKCmz8nEb5IGqoUBkugAJN6QMugAJ9cQAoWBAAAABwcm90b2NvbF92ZXJzaW9ucQFN6QNYDQAAAGxpdHRsZV9lbmRpYW5xAohYCgAAAHR5cGVfc2l6ZXNxA31xBChYBQAAAHNob3J0cQVLAlgDAAAAaW50cQZLBFgEAAAAbG9uZ3EHSwR1dS6AAihYBwAAAHN0b3JhZ2VxAGN0b3JjaApGbG9hdFN0b3JhZ2UKcQFYCgAAADM1MjEzODg4MzJxAlgGAAAAY3VkYTowcQNLAU50cQRRLoACXXEAWAoAAAAzNTIxMzg4ODMycQFhLgEAAAAAAAAAUeeLPw=="
+                    }
+                  ]
+                }
+              ]
+            },
+            0,
+            {
+              "py/tuple": []
+            },
+            {
+              "py/tuple": []
+            },
+            false,
+            {
+              "py/reduce": [
+                {
+                  "py/type": "collections.OrderedDict"
+                },
+                {
+                  "py/tuple": []
+                },
+                null,
+                null,
+                {
+                  "py/tuple": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "py/reduce": [
+        {
+          "py/function": "torch._utils._rebuild_tensor_v2"
+        },
+        {
+          "py/tuple": [
+            {
+              "py/reduce": [
+                {
+                  "py/function": "torch.storage._load_from_bytes"
+                },
+                {
+                  "py/tuple": [
+                    {
+                      "py/b64": "gAKKCmz8nEb5IGqoUBkugAJN6QMugAJ9cQAoWBAAAABwcm90b2NvbF92ZXJzaW9ucQFN6QNYDQAAAGxpdHRsZV9lbmRpYW5xAohYCgAAAHR5cGVfc2l6ZXNxA31xBChYBQAAAHNob3J0cQVLAlgDAAAAaW50cQZLBFgEAAAAbG9uZ3EHSwR1dS6AAihYBwAAAHN0b3JhZ2VxAGN0b3JjaApGbG9hdFN0b3JhZ2UKcQFYCgAAADM1MTgyNjI1MjhxAlgGAAAAY3VkYTowcQNLAU50cQRRLoACXXEAWAoAAAAzNTE4MjYyNTI4cQFhLgEAAAAAAAAAEawxQA=="
+                    }
+                  ]
+                }
+              ]
+            },
+            0,
+            {
+              "py/tuple": []
+            },
+            {
+              "py/tuple": []
+            },
+            false,
+            {
+              "py/reduce": [
+                {
+                  "py/type": "collections.OrderedDict"
+                },
+                {
+                  "py/tuple": []
+                },
+                null,
+                null,
+                {
+                  "py/tuple": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "py/reduce": [
+        {
+          "py/function": "torch._utils._rebuild_tensor_v2"
+        },
+        {
+          "py/tuple": [
+            {
+              "py/reduce": [
+                {
+                  "py/function": "torch.storage._load_from_bytes"
+                },
+                {
+                  "py/tuple": [
+                    {
+                      "py/b64": "gAKKCmz8nEb5IGqoUBkugAJN6QMugAJ9cQAoWBAAAABwcm90b2NvbF92ZXJzaW9ucQFN6QNYDQAAAGxpdHRsZV9lbmRpYW5xAohYCgAAAHR5cGVfc2l6ZXNxA31xBChYBQAAAHNob3J0cQVLAlgDAAAAaW50cQZLBFgEAAAAbG9uZ3EHSwR1dS6AAihYBwAAAHN0b3JhZ2VxAGN0b3JjaApGbG9hdFN0b3JhZ2UKcQFYCgAAADM1MTc3NTUxMjBxAlgGAAAAY3VkYTowcQNLAU50cQRRLoACXXEAWAoAAAAzNTE3NzU1MTIwcQFhLgEAAAAAAAAAVrsuQA=="
+                    }
+                  ]
+                }
+              ]
+            },
+            0,
+            {
+              "py/tuple": []
+            },
+            {
+              "py/tuple": []
+            },
+            false,
+            {
+              "py/reduce": [
+                {
+                  "py/type": "collections.OrderedDict"
+                },
+                {
+                  "py/tuple": []
+                },
+                null,
+                null,
+                {
+                  "py/tuple": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "py/reduce": [
+        {
+          "py/function": "torch._utils._rebuild_tensor_v2"
+        },
+        {
+          "py/tuple": [
+            {
+              "py/reduce": [
+                {
+                  "py/function": "torch.storage._load_from_bytes"
+                },
+                {
+                  "py/tuple": [
+                    {
+                      "py/b64": "gAKKCmz8nEb5IGqoUBkugAJN6QMugAJ9cQAoWBAAAABwcm90b2NvbF92ZXJzaW9ucQFN6QNYDQAAAGxpdHRsZV9lbmRpYW5xAohYCgAAAHR5cGVfc2l6ZXNxA31xBChYBQAAAHNob3J0cQVLAlgDAAAAaW50cQZLBFgEAAAAbG9uZ3EHSwR1dS6AAihYBwAAAHN0b3JhZ2VxAGN0b3JjaApGbG9hdFN0b3JhZ2UKcQFYCgAAADM1MTcwNzAxNDRxAlgGAAAAY3VkYTowcQNLAU50cQRRLoACXXEAWAoAAAAzNTE3MDcwMTQ0cQFhLgEAAAAAAAAA5tTKQA=="
+                    }
+                  ]
+                }
+              ]
+            },
+            0,
+            {
+              "py/tuple": []
+            },
+            {
+              "py/tuple": []
+            },
+            false,
+            {
+              "py/reduce": [
+                {
+                  "py/type": "collections.OrderedDict"
+                },
+                {
+                  "py/tuple": []
+                },
+                null,
+                null,
+                {
+                  "py/tuple": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "grad_norm_T": [
+    2498,
+    12881,
+    22957,
+    33198,
+    43463,
+    53730,
+    63884,
+    74133,
+    84341,
+    94521,
+    104737,
+    114977,
+    125164,
+    135349,
+    145556,
+    155800,
+    165913,
+    176081,
+    186197,
+    196453,
+    206502,
+    216686
+  ],
+  "loss_td": [
+    0.19947893917560577,
+    0.04089678078889847,
+    0.04994046688079834,
+    0.11134681850671768,
+    0.13360609114170074,
+    0.15513360500335693,
+    0.13028836250305176,
+    0.12386199086904526,
+    0.12658682465553284,
+    0.08147425949573517,
+    0.07972286641597748,
+    0.120648592710495,
+    0.09669192880392075,
+    0.09982295334339142,
+    0.10152772068977356,
+    0.14192096889019012,
+    0.11101362109184265,
+    0.16770632565021515,
+    0.1739475280046463,
+    0.15219591557979584,
+    0.22109006345272064,
+    0.2745031416416168
+  ],
+  "loss_td_T": [
+    2498,
+    12881,
+    22957,
+    33198,
+    43463,
+    53730,
+    63884,
+    74133,
+    84341,
+    94521,
+    104737,
+    114977,
+    125164,
+    135349,
+    145556,
+    155800,
+    165913,
+    176081,
+    186197,
+    196453,
+    206502,
+    216686
+  ],
+  "q_taken_mean": [
+    -0.0817066788196182,
+    0.06188228745868527,
+    0.09599047914647933,
+    0.17540665529423152,
+    0.32312330653901733,
+    0.38181586270871987,
+    0.38726879408073,
+    0.46332575464396286,
+    0.5452324105415861,
+    0.5502819652288733,
+    0.56193853443532,
+    0.6553161396608091,
+    0.5391148535698627,
+    0.5844994151659605,
+    0.6368495752095481,
+    0.685085014329806,
+    0.6591928842905406,
+    0.6995609166516408,
+    0.8121215324763194,
+    0.706929381127451,
+    0.9732235419152745,
+    0.8929661736853832
+  ],
+  "q_taken_mean_T": [
+    2498,
+    12881,
+    22957,
+    33198,
+    43463,
+    53730,
+    63884,
+    74133,
+    84341,
+    94521,
+    104737,
+    114977,
+    125164,
+    135349,
+    145556,
+    155800,
+    165913,
+    176081,
+    186197,
+    196453,
+    206502,
+    216686
+  ],
+  "return_mean": [
+    {
+      "dtype": "float64",
+      "py/object": "numpy.float64",
+      "value": 1.6854222385871829
+    },
+    {
+      "dtype": "float64",
+      "py/object": "numpy.float64",
+      "value": 3.008559884630472
+    },
+    {
+      "dtype": "float64",
+      "py/object": "numpy.float64",
+      "value": 3.6960293607936294
+    },
+    {
+      "dtype": "float64",
+      "py/object": "numpy.float64",
+      "value": 4.350915874721718
+    },
+    {
+      "dtype": "float64",
+      "py/object": "numpy.float64",
+      "value": 4.989701675199397
+    },
+    {
+      "dtype": "float64",
+      "py/object": "numpy.float64",
+      "value": 5.7847048459623345
+    },
+    {
+      "dtype": "float64",
+      "py/object": "numpy.float64",
+      "value": 6.3194727431248925
+    },
+    {
+      "dtype": "float64",
+      "py/object": "numpy.float64",
+      "value": 7.129340122002797
+    },
+    {
+      "dtype": "float64",
+      "py/object": "numpy.float64",
+      "value": 8.203196689627786
+    },
+    {
+      "dtype": "float64",
+      "py/object": "numpy.float64",
+      "value": 9.242722835365525
+    },
+    {
+      "dtype": "float64",
+      "py/object": "numpy.float64",
+      "value": 10.174667847563168
+    },
+    {
+      "dtype": "float64",
+      "py/object": "numpy.float64",
+      "value": 10.646257450938224
+    },
+    {
+      "dtype": "float64",
+      "py/object": "numpy.float64",
+      "value": 11.46117654840565
+    },
+    {
+      "dtype": "float64",
+      "py/object": "numpy.float64",
+      "value": 12.653753624531566
+    },
+    {
+      "dtype": "float64",
+      "py/object": "numpy.float64",
+      "value": 12.244022850728246
+    },
+    {
+      "dtype": "float64",
+      "py/object": "numpy.float64",
+      "value": 11.989129493271662
+    },
+    {
+      "dtype": "float64",
+      "py/object": "numpy.float64",
+      "value": 13.072906469739864
+    },
+    {
+      "dtype": "float64",
+      "py/object": "numpy.float64",
+      "value": 11.948180738887556
+    },
+    {
+      "dtype": "float64",
+      "py/object": "numpy.float64",
+      "value": 13.110224799917592
+    },
+    {
+      "dtype": "float64",
+      "py/object": "numpy.float64",
+      "value": 12.78468478011966
+    },
+    {
+      "dtype": "float64",
+      "py/object": "numpy.float64",
+      "value": 12.859680374293713
+    },
+    {
+      "dtype": "float64",
+      "py/object": "numpy.float64",
+      "value": 12.992627946330785
+    }
+  ],
+  "return_mean_T": [
+    320,
+    10537,
+    20893,
+    31303,
+    41359,
+    51441,
+    61723,
+    72098,
+    82364,
+    92600,
+    102958,
+    113135,
+    123264,
+    133523,
+    143805,
+    153805,
+    163916,
+    174413,
+    184579,
+    194699,
+    204997,
+    215073
+  ],
+  "return_std": [
+    {
+      "dtype": "float64",
+      "py/object": "numpy.float64",
+      "value": 0.49221585846423366
+    },
+    {
+      "dtype": "float64",
+      "py/object": "numpy.float64",
+      "value": 2.2400728508020626
+    },
+    {
+      "dtype": "float64",
+      "py/object": "numpy.float64",
+      "value": 2.3510154708482025
+    },
+    {
+      "dtype": "float64",
+      "py/object": "numpy.float64",
+      "value": 2.606235360479464
+    },
+    {
+      "dtype": "float64",
+      "py/object": "numpy.float64",
+      "value": 2.864143140321488
+    },
+    {
+      "dtype": "float64",
+      "py/object": "numpy.float64",
+      "value": 3.2554359846885035
+    },
+    {
+      "dtype": "float64",
+      "py/object": "numpy.float64",
+      "value": 4.695844213241003
+    },
+    {
+      "dtype": "float64",
+      "py/object": "numpy.float64",
+      "value": 4.4164155485741885
+    },
+    {
+      "dtype": "float64",
+      "py/object": "numpy.float64",
+      "value": 4.789218272561853
+    },
+    {
+      "dtype": "float64",
+      "py/object": "numpy.float64",
+      "value": 5.151236132170405
+    },
+    {
+      "dtype": "float64",
+      "py/object": "numpy.float64",
+      "value": 5.441813290240411
+    },
+    {
+      "dtype": "float64",
+      "py/object": "numpy.float64",
+      "value": 6.035631617676696
+    },
+    {
+      "dtype": "float64",
+      "py/object": "numpy.float64",
+      "value": 5.900838274532625
+    },
+    {
+      "dtype": "float64",
+      "py/object": "numpy.float64",
+      "value": 6.622556442157127
+    },
+    {
+      "dtype": "float64",
+      "py/object": "numpy.float64",
+      "value": 5.919279435124161
+    },
+    {
+      "dtype": "float64",
+      "py/object": "numpy.float64",
+      "value": 5.648566195820601
+    },
+    {
+      "dtype": "float64",
+      "py/object": "numpy.float64",
+      "value": 6.2786209242060345
+    },
+    {
+      "dtype": "float64",
+      "py/object": "numpy.float64",
+      "value": 5.593587254085253
+    },
+    {
+      "dtype": "float64",
+      "py/object": "numpy.float64",
+      "value": 6.377909977703948
+    },
+    {
+      "dtype": "float64",
+      "py/object": "numpy.float64",
+      "value": 5.9161379663497415
+    },
+    {
+      "dtype": "float64",
+      "py/object": "numpy.float64",
+      "value": 6.281321883526888
+    },
+    {
+      "dtype": "float64",
+      "py/object": "numpy.float64",
+      "value": 6.224531769309625
+    }
+  ],
+  "return_std_T": [
+    320,
+    10537,
+    20893,
+    31303,
+    41359,
+    51441,
+    61723,
+    72098,
+    82364,
+    92600,
+    102958,
+    113135,
+    123264,
+    133523,
+    143805,
+    153805,
+    163916,
+    174413,
+    184579,
+    194699,
+    204997,
+    215073
+  ],
+  "target_mean": [
+    0.019829415778716723,
+    0.0322771255207377,
+    0.09377556762470007,
+    0.19541008063540458,
+    0.3087215310392582,
+    0.3925631232606679,
+    0.3884930927737488,
+    0.4449848224651703,
+    0.5548534967359768,
+    0.5440078262544014,
+    0.5596521942727735,
+    0.6347283504035554,
+    0.5535594718284127,
+    0.6029836191295904,
+    0.6224607951439505,
+    0.7105865575396826,
+    0.6490708202622265,
+    0.7276473190137036,
+    0.8033011512601489,
+    0.7306570414624183,
+    0.952266370823389,
+    0.8381591883912656
+  ],
+  "target_mean_T": [
+    2498,
+    12881,
+    22957,
+    33198,
+    43463,
+    53730,
+    63884,
+    74133,
+    84341,
+    94521,
+    104737,
+    114977,
+    125164,
+    135349,
+    145556,
+    155800,
+    165913,
+    176081,
+    186197,
+    196453,
+    206502,
+    216686
+  ],
+  "td_error_abs": [
+    0.1994789435063676,
+    0.04089678240050037,
+    0.049940467628881734,
+    0.11134681598280827,
+    0.13360609815299856,
+    0.1551336115056818,
+    0.1302883645551084,
+    0.12386198722910216,
+    0.12658681961738394,
+    0.08147426121671435,
+    0.07972286856057399,
+    0.12064859493927513,
+    0.09669192664562627,
+    0.0998229549429511,
+    0.1015277228619545,
+    0.1419209690531305,
+    0.11101362113019828,
+    0.16770632964284507,
+    0.1739475317349776,
+    0.15219590928819443,
+    0.22109006943926512,
+    0.2745031455408868
+  ],
+  "td_error_abs_T": [
+    2498,
+    12881,
+    22957,
+    33198,
+    43463,
+    53730,
+    63884,
+    74133,
+    84341,
+    94521,
+    104737,
+    114977,
+    125164,
+    135349,
+    145556,
+    155800,
+    165913,
+    176081,
+    186197,
+    196453,
+    206502,
+    216686
+  ],
+  "test_battle_won_mean": [
+    0.0,
+    0.0625,
+    0.09375,
+    0.09375,
+    0.125,
+    0.09375,
+    0.1875,
+    0.09375,
+    0.125,
+    0.15625,
+    0.09375,
+    0.34375,
+    0.1875,
+    0.25,
+    0.1875,
+    0.3125,
+    0.28125,
+    0.21875,
+    0.40625,
+    0.21875,
+    0.40625,
+    0.375
+  ],
+  "test_battle_won_mean_T": [
+    320,
+    10537,
+    20893,
+    31303,
+    41359,
+    51441,
+    61723,
+    72098,
+    82364,
+    92600,
+    102958,
+    113135,
+    123264,
+    133523,
+    143805,
+    153805,
+    163916,
+    174413,
+    184579,
+    194699,
+    204997,
+    215073
+  ],
+  "test_dead_allies_mean": [
+    4.65625,
+    4.375,
+    4.46875,
+    4.625,
+    4.53125,
+    4.375,
+    4.46875,
+    4.53125,
+    4.25,
+    4.1875,
+    4.40625,
+    3.65625,
+    4.3125,
+    3.90625,
+    4.3125,
+    3.78125,
+    3.75,
+    4.03125,
+    3.71875,
+    4.09375,
+    3.5625,
+    3.5
+  ],
+  "test_dead_allies_mean_T": [
+    320,
+    10537,
+    20893,
+    31303,
+    41359,
+    51441,
+    61723,
+    72098,
+    82364,
+    92600,
+    102958,
+    113135,
+    123264,
+    133523,
+    143805,
+    153805,
+    163916,
+    174413,
+    184579,
+    194699,
+    204997,
+    215073
+  ],
+  "test_dead_enemies_mean": [
+    0.03125,
+    1.28125,
+    1.34375,
+    1.53125,
+    1.40625,
+    1.21875,
+    1.9375,
+    1.375,
+    1.90625,
+    1.78125,
+    1.65625,
+    2.25,
+    2.71875,
+    2.5,
+    2.65625,
+    2.8125,
+    2.78125,
+    2.375,
+    3.25,
+    2.34375,
+    2.6875,
+    2.90625
+  ],
+  "test_dead_enemies_mean_T": [
+    320,
+    10537,
+    20893,
+    31303,
+    41359,
+    51441,
+    61723,
+    72098,
+    82364,
+    92600,
+    102958,
+    113135,
+    123264,
+    133523,
+    143805,
+    153805,
+    163916,
+    174413,
+    184579,
+    194699,
+    204997,
+    215073
+  ],
+  "test_ep_length_mean": [
+    62.03125,
+    65.75,
+    87.125,
+    53.53125,
+    68.03125,
+    48.875,
+    48.75,
+    40.5625,
+    45.1875,
+    47.125,
+    41.3125,
+    43.375,
+    52.34375,
+    42.65625,
+    40.8125,
+    38.84375,
+    45.25,
+    41.4375,
+    41.28125,
+    56.03125,
+    55.84375,
+    47.5
+  ],
+  "test_ep_length_mean_T": [
+    320,
+    10537,
+    20893,
+    31303,
+    41359,
+    51441,
+    61723,
+    72098,
+    82364,
+    92600,
+    102958,
+    113135,
+    123264,
+    133523,
+    143805,
+    153805,
+    163916,
+    174413,
+    184579,
+    194699,
+    204997,
+    215073
+  ],
+  "test_return_mean": [
+    {
+      "dtype": "float64",
+      "py/object": "numpy.float64",
+      "value": 0.07319819819819819
+    },
+    {
+      "dtype": "float64",
+      "py/object": "numpy.float64",
+      "value": 6.719753052699808
+    },
+    {
+      "dtype": "float64",
+      "py/object": "numpy.float64",
+      "value": 7.19559294471565
+    },
+    {
+      "dtype": "float64",
+      "py/object": "numpy.float64",
+      "value": 8.273225881753147
+    },
+    {
+      "dtype": "float64",
+      "py/object": "numpy.float64",
+      "value": 9.271666146212201
+    },
+    {
+      "dtype": "float64",
+      "py/object": "numpy.float64",
+      "value": 8.630988785793324
+    },
+    {
+      "dtype": "float64",
+      "py/object": "numpy.float64",
+      "value": 11.368884819336941
+    },
+    {
+      "dtype": "float64",
+      "py/object": "numpy.float64",
+      "value": 9.3029239400861
+    },
+    {
+      "dtype": "float64",
+      "py/object": "numpy.float64",
+      "value": 10.036572812153715
+    },
+    {
+      "dtype": "float64",
+      "py/object": "numpy.float64",
+      "value": 10.355775657251975
+    },
+    {
+      "dtype": "float64",
+      "py/object": "numpy.float64",
+      "value": 10.01958453075721
+    },
+    {
+      "dtype": "float64",
+      "py/object": "numpy.float64",
+      "value": 12.218750419811556
+    },
+    {
+      "dtype": "float64",
+      "py/object": "numpy.float64",
+      "value": 11.975872517429975
+    },
+    {
+      "dtype": "float64",
+      "py/object": "numpy.float64",
+      "value": 12.199199133682937
+    },
+    {
+      "dtype": "float64",
+      "py/object": "numpy.float64",
+      "value": 12.12684279119415
+    },
+    {
+      "dtype": "float64",
+      "py/object": "numpy.float64",
+      "value": 13.629577322251606
+    },
+    {
+      "dtype": "float64",
+      "py/object": "numpy.float64",
+      "value": 12.947918289591028
+    },
+    {
+      "dtype": "float64",
+      "py/object": "numpy.float64",
+      "value": 11.237576381210072
+    },
+    {
+      "dtype": "float64",
+      "py/object": "numpy.float64",
+      "value": 14.960481728575523
+    },
+    {
+      "dtype": "float64",
+      "py/object": "numpy.float64",
+      "value": 12.76554635996505
+    },
+    {
+      "dtype": "float64",
+      "py/object": "numpy.float64",
+      "value": 13.758979661499222
+    },
+    {
+      "dtype": "float64",
+      "py/object": "numpy.float64",
+      "value": 13.898955574190673
+    }
+  ],
+  "test_return_mean_T": [
+    320,
+    10537,
+    20893,
+    31303,
+    41359,
+    51441,
+    61723,
+    72098,
+    82364,
+    92600,
+    102958,
+    113135,
+    123264,
+    133523,
+    143805,
+    153805,
+    163916,
+    174413,
+    184579,
+    194699,
+    204997,
+    215073
+  ],
+  "test_return_std": [
+    {
+      "dtype": "float64",
+      "py/object": "numpy.float64",
+      "value": 0.34850829111359866
+    },
+    {
+      "dtype": "float64",
+      "py/object": "numpy.float64",
+      "value": 5.032858517354262
+    },
+    {
+      "dtype": "float64",
+      "py/object": "numpy.float64",
+      "value": 4.838950135700701
+    },
+    {
+      "dtype": "float64",
+      "py/object": "numpy.float64",
+      "value": 4.8929404823056295
+    },
+    {
+      "dtype": "float64",
+      "py/object": "numpy.float64",
+      "value": 6.003680431125054
+    },
+    {
+      "dtype": "float64",
+      "py/object": "numpy.float64",
+      "value": 5.591536534420766
+    },
+    {
+      "dtype": "float64",
+      "py/object": "numpy.float64",
+      "value": 6.6752437849328325
+    },
+    {
+      "dtype": "float64",
+      "py/object": "numpy.float64",
+      "value": 5.072001663328368
+    },
+    {
+      "dtype": "float64",
+      "py/object": "numpy.float64",
+      "value": 5.176772382148203
+    },
+    {
+      "dtype": "float64",
+      "py/object": "numpy.float64",
+      "value": 5.855937421668034
+    },
+    {
+      "dtype": "float64",
+      "py/object": "numpy.float64",
+      "value": 5.360062384035758
+    },
+    {
+      "dtype": "float64",
+      "py/object": "numpy.float64",
+      "value": 6.892158612329484
+    },
+    {
+      "dtype": "float64",
+      "py/object": "numpy.float64",
+      "value": 5.577545788982138
+    },
+    {
+      "dtype": "float64",
+      "py/object": "numpy.float64",
+      "value": 5.527482850749827
+    },
+    {
+      "dtype": "float64",
+      "py/object": "numpy.float64",
+      "value": 4.447157245846
+    },
+    {
+      "dtype": "float64",
+      "py/object": "numpy.float64",
+      "value": 6.517449208361154
+    },
+    {
+      "dtype": "float64",
+      "py/object": "numpy.float64",
+      "value": 6.544922245967235
+    },
+    {
+      "dtype": "float64",
+      "py/object": "numpy.float64",
+      "value": 5.024969702475018
+    },
+    {
+      "dtype": "float64",
+      "py/object": "numpy.float64",
+      "value": 6.064453402878638
+    },
+    {
+      "dtype": "float64",
+      "py/object": "numpy.float64",
+      "value": 5.821090044476196
+    },
+    {
+      "dtype": "float64",
+      "py/object": "numpy.float64",
+      "value": 7.512056407467095
+    },
+    {
+      "dtype": "float64",
+      "py/object": "numpy.float64",
+      "value": 6.179506715363722
+    }
+  ],
+  "test_return_std_T": [
+    320,
+    10537,
+    20893,
+    31303,
+    41359,
+    51441,
+    61723,
+    72098,
+    82364,
+    92600,
+    102958,
+    113135,
+    123264,
+    133523,
+    143805,
+    153805,
+    163916,
+    174413,
+    184579,
+    194699,
+    204997,
+    215073
+  ]
+}
